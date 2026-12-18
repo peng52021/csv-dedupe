@@ -21,4 +21,4 @@ for (const name of readdirSync('/input')) {
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(out, { recursive: true });
 writeFileSync(out + '/entry.txt', program);
-console.log('Dedupe program written:', program.length, 'characters.');
+console.log('Dedupe program written to', out + '/entry.txt', '(' + program.length + ' characters)');
